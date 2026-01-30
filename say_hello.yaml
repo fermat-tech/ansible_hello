@@ -1,0 +1,8 @@
+---
+- name: Say Hello
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Say Hello Task
+      ansible.builtin.debug:
+        msg: "Hello"
